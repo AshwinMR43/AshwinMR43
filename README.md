@@ -10,22 +10,25 @@
 
 ## 🧠 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<div align="center">
+<img width="220" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+</div>
 
 ```python
 class Ashwin:
     def __init__(self):
         self.name = "Ashwin M R"
         self.location = "Thrissur, India"
-        self.degree = "M.Tech, VLSI Engineering @ Digital University Kerala"
-        self.role = "ML / Computer Vision / Neuromorphic Systems"
+        self.degree = "M.Tech VLSI @ Digital University Kerala"
+        self.role = "ML / CV / Neuromorphic Systems"
 
         self.stack = {
             "languages": ["Python", "Verilog"],
-            "ml_frameworks": ["PyTorch", "TensorFlow"],
-            "eda_tools": ["Xschem", "Magic", "ngspice", "LTspice"],
-            "focus_areas": [
-                "Spiking Neural Networks (SNN)",
+            "ml": ["PyTorch", "TensorFlow"],
+            "eda_tools": ["Xschem", "Magic",
+                          "ngspice", "LTspice"],
+            "focus": [
+                "Spiking Neural Networks",
                 "Image Classification",
                 "Feature Extraction",
                 "Edge AI Inference",
@@ -38,20 +41,16 @@ class Ashwin:
             "Scalable AI Systems",
         ]
 
-        self.fun_fact = (
-            "Helped tape out a Verilog PRNG core on TinyTapeout 4 🔬"
-        )
+        self.fun_fact = "Taped out a Verilog PRNG on TinyTapeout 4 🔬"
 
     def motto(self) -> str:
-        return "Squeeze more intelligence into fewer milliwatts. ⚡"
+        return "More intelligence, fewer milliwatts. ⚡"
 
 
 if __name__ == "__main__":
     me = Ashwin()
     print(me.motto())
 ```
-
-<br clear="right"/>
 
 ## 🛠️ Tech Stack
 
